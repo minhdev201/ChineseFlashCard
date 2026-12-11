@@ -31,5 +31,5 @@ export interface ActivityLog {
   added: number;
 }
 
-export type TabKey = 'flashcard' | 'add' | 'list' | 'stats' | 'network' | 'memory-game' | 'pinyin-game' | 'print';
+export type TabKey = 'flashcard' | 'add' | 'list' | 'stats' | 'network' | 'memory-game' | 'pinyin-game' | 'print' | 'expenses';
 

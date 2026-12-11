@@ -14,6 +14,7 @@ import {
   Gamepad2,
   PenTool,
   Printer,
+  Wallet,
 } from 'lucide-react';
 import type { TabKey } from '@/lib/types';
 
@@ -35,6 +36,7 @@ const TABS: { key: TabKey; label: string; icon: typeof LayoutGrid; description: 
   { key: 'print', label: 'In từ vựng', icon: Printer, description: 'In phiếu học & thẻ 2 trang' },
   { key: 'network', label: 'Mạng từ', icon: Network, description: 'Liên kết mạng lưới chữ Hán' },
   { key: 'stats', label: 'Dashboard', icon: LayoutDashboard, description: 'Tiến độ, thành tích & biểu đồ' },
+  { key: 'expenses', label: 'Chi tiêu', icon: Wallet, description: 'Ghi và xem khoản chi theo tháng' },
 ];
 
 

@@ -9,6 +9,7 @@ import { CharacterNetworkTab } from '@/components/CharacterNetworkTab';
 import { MemoryGameTab } from '@/components/MemoryGameTab';
 import { PinyinGameTab } from '@/components/PinyinGameTab';
 import { PrintVocabTab } from '@/components/PrintVocabTab';
+import { ExpensesTab } from '@/components/ExpensesTab';
 import { useAuth } from '@/lib/useAuth';
 import { useVocabStore } from '@/lib/useVocabStore';
 import type { TabKey } from '@/lib/types';
@@ -122,6 +123,7 @@ function App() {
         {tab === 'pinyin-game' && (
           <PinyinGameTab vocab={store.vocab} onSetMemoryBucket={store.setMemoryBucket} />
         )}
+        {tab === 'expenses' && <ExpensesTab key={user.id} userId={user.id} />}
       </main>
     </div>
   );
