@@ -67,10 +67,10 @@ export function Sidebar({
         </button>
       </div>
 
-      {/* Stats Summary Pills */}
-      <div className="px-4 py-3 bg-slate-950/60 border-b border-slate-800/60 flex items-center justify-between gap-2">
+      {/* Stats Summary */}
+      <div className="bg-slate-950/60 border-b border-slate-800/60 grid grid-cols-2 divide-x divide-slate-800/80">
         <div
-          className="flex-1 flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-slate-800/70 border border-slate-700/60"
+          className="flex items-center justify-center gap-2 py-3 px-3"
           title="Chuỗi ngày học liên tục"
         >
           <Flame className="w-4 h-4 text-orange-400 animate-flame" />
@@ -81,7 +81,7 @@ export function Sidebar({
         </div>
 
         <div
-          className="flex-1 flex items-center justify-center gap-2 py-2 px-3 rounded-xl bg-slate-800/70 border border-slate-700/60"
+          className="flex items-center justify-center gap-2 py-3 px-3"
           title="Tổng số từ vựng trong kho"
         >
           <BookOpen className="w-4 h-4 text-indigo-400" />
